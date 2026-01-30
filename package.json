@@ -2,7 +2,7 @@
   "name": "typelock-timer",
   "displayName": "TypeLock Timer",
   "description": "Unlock typing time with a countdown timer.",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "publisher": "0disoft",
   "repository": {
     "type": "git",
