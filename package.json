@@ -1,0 +1,71 @@
+{
+  "name": "typelock-timer",
+  "displayName": "TypeLock Timer",
+  "description": "Unlock typing time with a countdown timer.",
+  "version": "1.0.1",
+  "publisher": "0disoft",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/0disoft/typelock-timer"
+  },
+  "license": "MIT",
+  "icon": "media/icon.png",
+  "engines": {
+    "vscode": "^1.104.0"
+  },
+  "categories": [
+    "Other"
+  ],
+  "keywords": [
+    "timer",
+    "countdown",
+    "focus",
+    "productivity",
+    "typing",
+    "lock",
+    "timebox"
+  ],
+  "activationEvents": [
+    "onStartupFinished"
+  ],
+  "main": "./out/extension.js",
+  "files": [
+    "out/**",
+    "media/**",
+    "README.md",
+    "CHANGELOG.md",
+    "LICENSE"
+  ],
+  "contributes": {
+    "commands": [
+      {
+        "command": "typelock-timer.startTimer",
+        "title": "Start Timer",
+        "category": "TypeLock Timer"
+      },
+      {
+        "command": "typelock-timer.stopTimer",
+        "title": "Stop and Lock",
+        "category": "TypeLock Timer"
+      }
+    ]
+  },
+  "scripts": {
+    "vscode:prepublish": "pnpm run compile",
+    "compile": "tsc -p ./",
+    "watch": "tsc -watch -p ./",
+    "pretest": "pnpm run compile && pnpm run lint",
+    "lint": "eslint src",
+    "test": "vscode-test"
+  },
+  "devDependencies": {
+    "@types/mocha": "^10.0.10",
+    "@types/node": "~22.19.7",
+    "@types/vscode": "1.104.0",
+    "@vscode/test-cli": "^0.0.12",
+    "@vscode/test-electron": "^2.5.2",
+    "eslint": "^9.39.2",
+    "typescript": "^5.9.3",
+    "typescript-eslint": "^8.54.0"
+  }
+}
